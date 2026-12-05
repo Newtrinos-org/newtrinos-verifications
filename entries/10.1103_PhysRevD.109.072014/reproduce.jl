@@ -1,5 +1,5 @@
 # Reproduction of Super-Kamiokande, Phys. Rev. D 109, 072014 (2024) [arXiv:2311.05105] with Newtrinos.jl (module `super_k`).
-# Data: Super-K I–V atmospheric neutrino data release (zenodo 8401262). Expensive: run with many threads (e.g. --threads=100).
+# Data: Super-K I–V atmospheric neutrino data release v2 (zenodo 23934639; v1: 8401262). Expensive: run with many threads (e.g. --threads=100).
 # Run from this directory with the Newtrinos.jl environment at the pinned commit:
 #   julia -t 100 --project=<path to Newtrinos.jl> reproduce.jl
 using Newtrinos, Distributions, DataStructures, Accessors, FileIO, CairoMakie, CSV, DataFrames, DelimitedFiles

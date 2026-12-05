@@ -1,31 +1,31 @@
 # written by tools/run_entry.jl — do not edit
 [files]
-"ours/fig14_1d_profiles.png" = "dd7f2e95251d669702a101a48f43f0c579ab80819032c68009489f958e08c301"
-"results/superk.jld2" = "3410b8377e4fd064e91baa704d1b88fd6e1d5ab9bf975909e462a478048b401f"
-"results/superk_IO_dcp.csv" = "bb35a836515a04272ad7022efe03878aec16fbc70a29ef29bfe52fe8bc215361"
-"results/superk_IO_dm2.csv" = "b07e9a7ab1bce119d41d733a2b565ce5937d41f58104e480882e30850c0b6ec5"
-"results/superk_IO_th13.csv" = "4d23f0ea3a302625929c5919e85b100f6a077a59b6f94091300dde9a24a809d8"
-"results/superk_IO_th23.csv" = "aaf4f646c9e04def69c90f63567f57d4ad4988bebe8c7ce41bb6e346e3a1c1a9"
-"results/superk_NO_dcp.csv" = "d91a8f4a717c673c9e361f331906132cf527d28b7bebe70b4603c9ac8272354e"
-"results/superk_NO_dm2.csv" = "10e3b1bee8155f2a3d3e602bb99e8f021042d574c185a26985a4aa2a249ee10b"
-"results/superk_NO_th13.csv" = "b23e769f73c5c4710db0d7754191b5b93473b881253985e4506c2f1c04531606"
-"results/superk_NO_th23.csv" = "581d8fb7ccef5dac699ee5424ca0bdc3de57f85189f29d5d334627799e7d18ba"
+"ours/fig14_1d_profiles.png" = "458f411e8c94afe01529ceef95df9247fb4999bbee2898ba20fab7d93c4aebd8"
+"results/superk.jld2" = "d1427f126326fe276236130214039cfab805cb7fefe2e1e1d77c10a9a2353d0a"
+"results/superk_IO_dcp.csv" = "569855645243800277e404ac40628333bb72368931db1dedbc011e8f560f4420"
+"results/superk_IO_dm2.csv" = "bb670458d06030b89a588ec7f086308fe5246f1511cdd14b903129cfc0445e4e"
+"results/superk_IO_th13.csv" = "a3ac1e5554171b297dcc95a94d7f2f700a54cc825001dfc9f22510eccbc92db5"
+"results/superk_IO_th23.csv" = "a30a305b87b9bdfd6523a1bfd1c0277506fa59e5e08f5d01ea94163cd4e460e1"
+"results/superk_NO_dcp.csv" = "9e2c88f0f92ec3ca8c66a1220b36f7bcaaeb25a6bb8d3f36fe0b2ff84475ad12"
+"results/superk_NO_dm2.csv" = "248921e4ea9cd410babbf6fada732a8f6d17414007b54636d592c6004338cb4c"
+"results/superk_NO_th13.csv" = "8583c535f21f4dbbb2f5cc02cbf369fa8eaa743e1e743d7936b6955984d746d3"
+"results/superk_NO_th23.csv" = "7203fd092322e5287be549ddc600185a999f5737d0a1bb0de31af258903227f6"
 
 [fit_cache]
 note = "cached fit points are reused only from runs at the same Newtrinos commit"
-reused_points = 288
+reused_points = 0
 total_points = 288
 
 [newtrinos]
-commit = "1232cf01ac193dc02b37c57b9713b796d277e9fa"
+commit = "99d1150d3d9216e2559b602d07f5f65a945dd3fc"
 repository = "https://github.com/Newtrinos-org/Newtrinos.jl"
 
 [run]
-command = "julia -t 128 --project=<Newtrinos.jl @ 1232cf01ac> reproduce.jl"
+command = "julia -t 100 --project=<Newtrinos.jl @ 99d1150d3d> reproduce.jl"
 cpu = "AMD EPYC 7702P 64-Core Processor"
 cpu_threads = 128
-date = "2026-10-05T06:33:36Z"
+date = "2026-12-04T09:16:37Z"
 julia = "1.12.5"
 os = "Linux"
-threads = 128
-wall_time_s = 162.0
+threads = 100
+wall_time_s = 41276.2

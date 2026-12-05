@@ -12,21 +12,23 @@ status = "reproduced"
 category = "experimental"
 added = "2026-10-02"
 summary = """
-SK-only atmospheric neutrino fit with sin²θ₁₃ free, using the Super-K I–V data release (binned data and MC with \
+SK-only atmospheric neutrino fit with sin²θ₁₃ free, using the Super-K I–V data release v2 (binned data and MC with \
 systematic response), for both mass orderings, compared with the official Δχ² tables of the release."""
 caveats = [
-  "The detector response is modelled from the released MC (smoothed response matrices); the official tables come from the full SK analysis.",
+  "The detector response is modelled from the released MC (response matrices fitted to the unoscillated MC, deconvolved by the nominal rate); the official tables come from the full SK analysis.",
+  "50 of the 930 bins are left out of the likelihood (the lowest-momentum rows of SK-I–III e-like 0-decay-e and SK-IV–V ν̄e-like samples): they carry ≈40% of the expected δCP sensitivity, without SK's low-energy systematics; with all bins our δCP modulation reaches Δχ² ≈ 9.",
   "The official tables are relative to each ordering; the IO curves are shifted by the quoted Δχ²(IO − NO) = 5.23.",
-  "Good agreement in sin²θ₁₃, |Δm²| and the mass-ordering preference (ours ≈ 5.3); our sin²θ₂₃ minimum is at ≈ 0.475 (official 0.45) and our δCP modulation is stronger (maximum Δχ² ≈ 6.0 vs 4.7 in NO).",
+  "Good agreement in sin²θ₁₃, |Δm²| and the mass-ordering preference (ours ≈ 5.2); our sin²θ₂₃ minimum is at ≈ 0.50 (official 0.45), our δCP minimum in NO at ≈ −2.8 (official ≈ −1.9), and our δCP modulation is stronger (maximum Δχ² ≈ 6.2 vs 4.7 in NO, 3.2 vs 1.7 above the minimum in IO).",
   "Computationally expensive (≈80 free parameters per fit): run on a large machine with many threads.",
 ]
 links = [
-  { label = "Data release (zenodo 8401262)", url = "https://doi.org/10.5281/zenodo.8401262" },
+  { label = "Data release v2 (zenodo 23934639)", url = "https://doi.org/10.5281/zenodo.23934639" },
+  { label = "Data release v1 (zenodo 8401262)", url = "https://doi.org/10.5281/zenodo.8401262" },
 ]
 
 [newtrinos]
 repository = "https://github.com/Newtrinos-org/Newtrinos.jl"
-commit = "1232cf01ac193dc02b37c57b9713b796d277e9fa"
+commit = "99d1150d3d9216e2559b602d07f5f65a945dd3fc"
 modules = ["super_k"]
 
 [[figures]]
