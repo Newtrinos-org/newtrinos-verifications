@@ -1,0 +1,35 @@
+# written by tools/run_entry.jl — do not edit
+[files]
+"ours/fig3_spectrum.png" = "814e767729b4af8922c6266f766891174553fe033d2ea6158252f97a21ba7c44"
+"ours/fig4_dm31_juno_only.png" = "7567459836a333c47ea50aa175b0f03de230a09c594273623781eda16632720a"
+"ours/fig5_dm31_dyb.png" = "7e32671a96fec0c6e5bac5b5822361ce797d4045f7f2ff90293097a6a3634b9a"
+"ours/fig6_th12_dm21.png" = "56643b4b98b95caec2f3b0244f776059a56adb06cf1f10837c01c7619b9deb02"
+"ours/fig7_dm31_dyb_lbl.png" = "c2f5843bc32edff02dc725056940ae8b7b579b26bc93e656c5fe5105e94ee1dd"
+"results/juno_bestfit.jld2" = "5c0d17c9f44d9a3f35dc6aa3a6cec56525613f7e86b17e47c2307a08347c9532"
+"results/juno_dm21_1d.csv" = "d196ed3a7d037f2df57850bf636d2f927071329b5f4f37abf89ecca725252d6f"
+"results/juno_dm31_profiles.csv" = "3b5f2cb0e3d08bcc71c0f4c893bf2fb91872226dc207fee2aa94b5537d92a277"
+"results/juno_dm31_profiles.jld2" = "1362f3021141bdec8c31f807a764ea91802e9e16b05e7abe8a6a5d924d9f1602"
+"results/juno_solar_profiles.jld2" = "83f61ecbb366aa49da454b898030afe237922b6d74b58936bd5fd7450ec48074"
+"results/juno_th12_1d.csv" = "9aa64fb00d5817472b213452f59e160d8fe8d6e0dc637113d46e24bb769c7408"
+"results/juno_th12_dm21.csv" = "9467d128bb78724372329d41ac7768f1b1783c76d4acc74238bebdf7135e6149"
+"results/spectrum.csv" = "70bb876860980dc2cad3d6854039b92f7e2576728f5f9ff54f9f9aa11f164ff3"
+"results/summary.txt" = "2f4c56c1c2d19998bc06d41968c271e008d3ce1f9d8b58850a8752e031ac0951"
+
+[fit_cache]
+note = "cached fit points are reused only from runs at the same Newtrinos commit"
+reused_points = 0
+total_points = 485
+
+[newtrinos]
+commit = "1ac741f45d5197053db8479660869646cef02025"
+repository = "https://github.com/Newtrinos-org/Newtrinos.jl"
+
+[run]
+command = "julia -t 16 --project=<Newtrinos.jl @ 1ac741f45d> reproduce.jl"
+cpu = "13th Gen Intel(R) Core(TM) i7-13700H"
+cpu_threads = 20
+date = "2026-12-18T10:30:03Z"
+julia = "1.13.4"
+os = "Linux"
+threads = 16
+wall_time_s = 7843.5
