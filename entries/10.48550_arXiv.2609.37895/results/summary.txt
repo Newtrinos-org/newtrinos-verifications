@@ -1,0 +1,17 @@
+JUNO 207.2 days (+ TAO 31 days, Daya Bay spectrum pulls), Newtrinos | JUNO paper
+sin2_theta12            0.3026 +0.0057 -0.0054 | 0.3036 ± 0.0064   (NO, DYB pull; 1D profile)
+dm2_21 [1e-5 eV^2]      7.456 +0.071 -0.072    | 7.388 ± 0.078     (NO, DYB pull; 1D profile)
+dm2_31 NO [1e-3 eV^2]   +2.514 +-0.003 -0.017   | +2.509 +0.027 -0.025  (DYB pull; paper: Feldman-Cousins, here Δχ²=1)
+dm2_31 IO [1e-3 eV^2]   -2.488 +-0.001 -0.016   | -2.482 +0.025 -0.026  (DYB pull; paper: Feldman-Cousins, here Δχ²=1)
+Δχ²(IO−NO), JUNO only     0.97 | 1.57 (Fig. 4: lowest IO minimum −1.919, NO 1.958)
+Δχ²(IO−NO), DYB pull      0.28 | 0.05 (Fig. 7; extracted 0.05)
+Δχ²(IO−NO), DYB+LBL pulls 6.02 | 4.86 (Fig. 7; extracted 4.86)
+dm2_31 with DYB+LBL [1e-3 eV^2]: NO +2.515, IO -2.453 | NO +2.512, IO -2.457 (Fig. 7 minima, extracted)
+check: coarse vs fine Δm²₃₁ grid, NO: max |Δχ²| difference 0.000 at 8 common points
+check: coarse vs fine Δm²₃₁ grid, IO: max |Δχ²| difference 0.000 at 8 common points
+
+Local minima of the JUNO-only profile, Newtrinos (dm2_31 [1e-3 eV^2], Δχ²):
+  IO: -2.700 (9.52), -2.500 (5.32), -2.150 (0.97), -1.950 (2.86), -1.750 (8.57)
+  NO: +1.750 (4.43), +1.950 (0.00), +2.200 (2.70), +2.500 (4.68), +2.750 (9.87), +2.900 (10.98)
+Paper (Fig. 4): IO -2.850 (11.29), -2.704 (10.01), -2.481 (5.61), -2.151 (2.44), -1.919 (1.57), -1.712 (8.47)
+                NO +1.741 (7.94), +1.958 (0.00), +2.189 (3.29), +2.506 (5.29), +2.749 (10.42), +2.880 (10.61)
